@@ -1,9 +1,6 @@
 # Handwritten Digit Recognition
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RaghavBansal007/Handwritten-Digit-Recognition/blob/main/Handwrittendigitrecog.ipynb)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 
 I built a Convolutional Neural Network (CNN) using TensorFlow and Keras to recognize handwritten digits (0–9) from the MNIST dataset. To make it easy to test without uploading image files, I also added a simple HTML5 drawing canvas at the end of the notebook where you can sketch a digit and see the model's prediction and confidence for each number.
 
